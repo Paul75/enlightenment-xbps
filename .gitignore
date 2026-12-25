@@ -1,0 +1,4 @@
+*.xbps
+*.xbps.sig2
+SHA256SUMS
+x86_64-repodata
