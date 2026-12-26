@@ -16,6 +16,12 @@ Packages are built using [Void Linux XBPS](https://github.com/void-linux/void-pa
 | `enlightenment-devel` | 0.28.0 | Enlightenment development files |
 | `enlightenment-wallpapers` | 0.28.0 | Official Enlightenment wallpapers |
 
+### Display manager
+
+| Package | Version | Description |
+|---|---:|---|
+| `entrance` | 3.0.1_2 | Enlightenment display manager (login manager) |
+
 ### Applications
 
 | Package | Version | Description |
@@ -55,7 +61,6 @@ curl -fsSL https://raw.githubusercontent.com/Paul75/enlightenment-xbps/main/xbps
 - Key size: 4096 bits
 - SHA256: `e80c029a36f662705cbbb088fa1a9a0a628df9e0d9994a436fde5acb3abc6645`
 
-
 ### 2. Add the repository
 
 Create an XBPS repository configuration file:
@@ -81,11 +86,23 @@ Install the Enlightenment desktop:
 sudo xbps-install -y enlightenment
 ```
 
+### 4. Install additional applications
+
 Install additional applications as needed:
 
 ```sh
 sudo xbps-install -y terminology rage-player ephoto evisum ecrire entice
 ```
+
+### 5. Install Entrance (optional)
+
+Entrance is the Enlightenment display manager. Install it if you want to use it as your graphical login manager:
+
+```sh
+sudo xbps-install -y entrance
+```
+
+Entrance requires additional system configuration, including its runit service and graphical session setup.
 
 ## Package verification
 
